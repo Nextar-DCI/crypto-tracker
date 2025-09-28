@@ -1,4 +1,6 @@
-requests
-apscheduler
 fastapi
 uvicorn
+requests
+psycopg2-binary
+apscheduler
+
