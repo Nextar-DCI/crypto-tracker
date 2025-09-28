@@ -5,3 +5,6 @@ __pycache__/
 *.db
 .venv/
 server_port.txt
+*.db
+__pycache__/
+.idea/
